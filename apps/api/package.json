@@ -13,7 +13,7 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@hono/node-server": "2.1.6",
+		"@hono/node-server": "2.1.11",
 		"@hono/zod-validator": "0.9.1",
 		"@orbita/agents": "workspace:*",
 		"@orbita/core": "workspace:*",
@@ -24,13 +24,13 @@
 		"@orbita/security": "workspace:*",
 		"@orbita/shared": "workspace:*",
 		"@orbita/tokens": "workspace:*",
-		"bullmq": "6.7.1",
+		"bullmq": "6.7.13",
 		"hono": "4.13.16",
 		"tsx": "4.23.15",
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
 		"esbuild": "0.28.2",
-		"pluggy-connect-sdk": "2.15.0"
+		"pluggy-connect-sdk": "2.16.0"
 	}
 }
